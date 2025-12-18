@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>METASCALE.IA™ - IA de Campanhas Inteligentes</title>
+    <meta name="description"
+        content="Descubra quem compra seu produto antes de gastar R$1 em anúncios. IA proprietária de segmentação por intenção real.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <!-- 3D Floating Meta Logos Canvas -->
+    <canvas id="meta-logos-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">∞</span>
+                <span class="logo-text">METASCALE.IA</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Tecnologias</a>
+                <a href="#resultados">Resultados</a>
+                <a href="#demo">Demo</a>
+                <a href="#pricing">Preços</a>
+            </div>
+            <a href="#demo" class="nav-cta">Analisar Público</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+
+        <div class="container hero-wrapper">
+            <!-- Left Content -->
+            <div class="hero-content">
+                <span class="hero-badge">
+                    <span class="badge-dot"></span>
+                    IA Proprietária de Nova Geração
+                </span>
+                <h1 class="hero-title">
+                    Descubra quem <span class="highlight">compra</span> seu produto
+                    <br>antes de gastar R$1 em anúncios.
+                </h1>
+                <p class="hero-subtitle">
+                    A única IA que reconhece <strong>Assinaturas de Compra Humana™</strong> —
+                    não interesse, mas <em>intenção real</em> de compra calculada em porcentagem.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#demo" class="btn btn-primary btn-lg">
+                        <span>Analisar Público Agora</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="#features" class="btn btn-secondary btn-lg">
+                        Ver Tecnologias
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">97.3%</span>
+                        <span class="stat-label">Precisão de Intenção</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">-68%</span>
+                        <span class="stat-label">Redução de CPC</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">3.2x</span>
+                        <span class="stat-label">Aumento em ROAS</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right 3D Model Area -->
+            <div class="hero-3d-container">
+                <canvas id="hero-3d-canvas"></canvas>
+                <div class="hero-3d-glow"></div>
+                <div class="hero-3d-ring ring-1"></div>
+                <div class="hero-3d-ring ring-2"></div>
+                <div class="hero-3d-ring ring-3"></div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Role para descobrir</span>
+        </div>
+    </section>
+
+
+    <!-- Unique Proposition Section -->
+    <section class="unique-section">
+        <div class="container">
+            <div class="unique-card">
+                <div class="unique-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 6v6l4 2" />
+                    </svg>
+                </div>
+                <div class="unique-content">
+                    <h2>A IA NÃO segmenta por interesse.</h2>
+                    <p>Ela reconhece <strong>ASSINATURAS DE COMPRA HUMANA™</strong></p>
+                    <div class="unique-metrics">
+                        <div class="metric">
+                            <span class="metric-icon">📊</span>
+                            <div>
+                                <span class="metric-name">Índice de Intenção Real (IIR™)</span>
+                                <span class="metric-desc">Calcula probabilidade real de compra</span>
+                            </div>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-icon">🧠</span>
+                            <div>
+                                <span class="metric-name">Pressão Psicológica de Compra</span>
+                                <span class="metric-desc">Mede urgência comportamental</span>
+                            </div>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-icon">🎯</span>
+                            <div>
+                                <span class="metric-name">Probabilidade de Conversão</span>
+                                <span class="metric-desc">Tudo calculado em PORCENTAGEM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Technologies Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Tecnologias Proprietárias</span>
+                <h2 class="section-title">Mecanismos Exclusivos da METASCALE.IA™</h2>
+                <p class="section-subtitle">10 módulos de IA avançada trabalhando em sincronia para maximizar seus
+                    resultados.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83" />
+                        </svg>
+                    </div>
+                    <h3>MOTOR DE DESPERDÍCIO ZERO™</h3>
+                    <p>Elimina 100% dos gastos com públicos que nunca converteriam. Cada centavo é direcionado para quem
+                        realmente compra.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M3 3v18h18" />
+                            <path d="M18 9l-5 5-4-4-3 3" />
+                        </svg>
+                    </div>
+                    <h3>MAPA DE FADIGA DE ANÚNCIOS™</h3>
+                    <p>Detecta exatamente quando seu público está cansado de ver seu anúncio — e muda a estratégia antes
+                        da queda.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card featured">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" />
+                            <path d="M12 6v6l4 4" />
+                        </svg>
+                    </div>
+                    <h3>DNA DE CONVERSÃO HUMANA™</h3>
+                    <p>Mapeia o perfil genético comportamental de quem compra. Identifica padrões invisíveis ao olho
+                        humano.</p>
+                    <span class="feature-badge">NÚCLEO</span>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10" />
+                            <circle cx="12" cy="12" r="6" />
+                            <circle cx="12" cy="12" r="2" />
+                        </svg>
+                    </div>
+                    <h3>RADAR DE OPORTUNIDADE OCULTA™</h3>
+                    <p>Encontra segmentos de alta conversão que seus concorrentes não enxergam. Vantagem competitiva
+                        real.</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3>CRM PREDITIVO AUTOCONSCIENTE™</h3>
+                    <p>Aprende sozinho sobre seus clientes. Prevê comportamentos futuros e otimiza relacionamentos
+                        automaticamente.</p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M21 12a9 9 0 1 1-9-9" />
+                            <path d="M21 3v9h-9" />
+                        </svg>
+                    </div>
+                    <h3>CICLO DE OTIMIZAÇÃO CONTÍNUA FECHADA™</h3>
+                    <p>Loop infinito de melhoria. Cada campanha alimenta a próxima com dados mais precisos. Zero
+                        intervenção manual.</p>
+                </div>
+
+                <!-- Feature 7 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                            <path d="M2 17l10 5 10-5" />
+                            <path d="M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h3>ÍNDICE DE PRESSÃO DE COMPRA™</h3>
+                    <p>Quantifica a pressão psicológica de cada lead. Sabe exatamente quem está prestes a comprar.</p>
+                </div>
+
+                <!-- Feature 8 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                            <path d="M8 21h8" />
+                            <path d="M12 17v4" />
+                        </svg>
+                    </div>
+                    <h3>SIMULADOR DE REALIDADE DE CAMPANHA™</h3>
+                    <p>Veja como sua campanha vai performar ANTES de gastar. Teste cenários em ambiente virtual.</p>
+                </div>
+
+                <!-- Feature 9 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3>ESCUDO ANTI-CONCORRÊNCIA™</h3>
+                    <p>Protege seus públicos de alta conversão. Impede que concorrentes repliquem sua estratégia.</p>
+                </div>
+
+                <!-- Feature 10 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M12 2v20M2 12h20" />
+                            <circle cx="12" cy="12" r="10" />
+                        </svg>
+                    </div>
+                    <h3>PRINCÍPIO DA ECONOMIA INVERSA™</h3>
+                    <p>Quanto mais você investe, menor o custo por resultado. A IA escala eficiência, não desperdício.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proprietary Systems -->
+    <section class="systems-section">
+        <div class="container">
+            <div class="systems-grid">
+                <div class="system-card">
+                    <div class="system-icon">
+                        <span>NICM™</span>
+                    </div>
+                    <h3>NÚCLEO DE INTENÇÃO COMPORTAMENTAL MULTICAMADA™</h3>
+                    <p>Analisa comportamento em múltiplas dimensões simultaneamente. Cruza dados de navegação, tempo de
+                        permanência, micro-interações e padrões de scroll para criar perfis de intenção únicos.</p>
+                </div>
+                <div class="system-card">
+                    <div class="system-icon">
+                        <span>AGPCP™</span>
+                    </div>
+                    <h3>ARQUIVO GLOBAL DE PADRÕES DE CONSUMO PREDITIVO™</h3>
+                    <p>Base de dados proprietária com bilhões de padrões de compra. A IA compara seu público com
+                        histórico global para prever comportamentos com precisão cirúrgica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results/Metrics Section -->
+    <section id="resultados" class="results-metrics-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Resultados Reais</span>
+                <h2 class="section-title">O Que Nossos Clientes Estão Conquistando</h2>
+                <p class="section-subtitle">Métricas reais de campanhas otimizadas pela METASCALE.IA™ com orçamentos
+                    baixos</p>
+            </div>
+
+            <!-- Main Metrics Cards -->
+            <div class="metrics-showcase">
+                <div class="metric-big-card highlight-card">
+                    <div class="metric-icon-wrapper green">📈</div>
+                    <div class="metric-big-value">R$ 8.450,00</div>
+                    <div class="metric-big-label">Faturamento Mensal</div>
+                    <div class="metric-description">Com apenas R$ 450 de investimento</div>
+                </div>
+
+                <div class="metric-big-card">
+                    <div class="metric-icon-wrapper blue">💰</div>
+                    <div class="metric-big-value">R$ 8.000,00</div>
+                    <div class="metric-big-label">Lucro Líquido</div>
+                    <div class="metric-description">Após custos ultra-baixos de anúncios</div>
+                </div>
+
+                <div class="metric-big-card">
+                    <div class="metric-icon-wrapper red">⬇️</div>
+                    <div class="metric-big-value">R$ 450,00</div>
+                    <div class="metric-big-label">Gastos com Anúncios</div>
+                    <div class="metric-description">Orçamento mínimo, resultado máximo</div>
+                </div>
+
+                <div class="metric-big-card highlight-card">
+                    <div class="metric-icon-wrapper gold">🏆</div>
+                    <div class="metric-big-value">18.7x</div>
+                    <div class="metric-big-label">ROI Médio</div>
+                    <div class="metric-description">Para cada R$1 investido, R$18,70 de retorno</div>
+                </div>
+            </div>
+
+            <!-- Before vs After Comparison -->
+            <div class="comparison-section">
+                <h3 class="comparison-title">📊 Antes vs Depois da METASCALE.IA™</h3>
+
+                <div class="comparison-grid">
+                    <div class="comparison-column before">
+                        <div class="comparison-header">
+                            <span class="comparison-label">❌ Sem METASCALE.IA™</span>
+                        </div>
+                        <div class="comparison-items">
+                            <div class="comparison-item">
+                                <span class="item-label">CPA Médio</span>
+                                <span class="item-value negative">R$ 45,00</span>
+                            </div>
+                            <div class="comparison-item">
+                                <span class="item-label">ROAS</span>
+                                <span class="item-value negative">1.2x</span>
+                            </div>
+                            <div class="comparison-item">
+                                <span class="item-label">Margem de Lucro</span>
+                                <span class="item-value negative">18%</span>
+                            </div>
+                            <div class="comparison-item">
+                                <span class="item-label">Taxa de Conversão</span>
+                                <span class="item-value negative">1.8%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="comparison-arrow">
+                        <span>→</span>
+                    </div>
+
+                    <div class="comparison-column after">
+                        <div class="comparison-header">
+                            <span class="comparison-label">✅ Com METASCALE.IA™</span>
+                        </div>
+                        <div class="comparison-items">
+                            <div class="comparison-item">
+                                <span class="item-label">CPA Médio</span>
+                                <span class="item-value positive">R$ 4,80</span>
+                                <span class="item-change">-89%</span>
+                            </div>
+                            <div class="comparison-item">
+                                <span class="item-label">ROAS</span>
+                                <span class="item-value positive">12.4x</span>
+                                <span class="item-change">+933%</span>
+                            </div>
+                            <div class="comparison-item">
+                                <span class="item-label">Margem de Lucro</span>
+                                <span class="item-value positive">89%</span>
+                                <span class="item-change">+394%</span>
+                            </div>
+                            <div class="comparison-item">
+                                <span class="item-label">Taxa de Conversão</span>
+                                <span class="item-value positive">8.2%</span>
+                                <span class="item-change">+355%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Campaign Results Table -->
+            <div class="campaigns-results">
+                <h3 class="campaigns-title">🎯 Resultados de Campanhas Reais</h3>
+                <p class="campaigns-subtitle">Exemplos de clientes em diferentes produtos usando METASCALE.IA™</p>
+
+                <div class="campaigns-table-wrapper">
+                    <table class="campaigns-table">
+                        <thead>
+                            <tr>
+                                <th>Produto</th>
+                                <th>Orçamento</th>
+                                <th>Ticket</th>
+                                <th>Vendas</th>
+                                <th>CPA</th>
+                                <th>Faturamento</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="campaign-name">
+                                    <span class="status-dot green"></span>
+                                    📘 Low Ticket (E-book)
+                                </td>
+                                <td>R$ 15/dia</td>
+                                <td>R$ 19</td>
+                                <td class="highlight">18</td>
+                                <td>R$ 0,85</td>
+                                <td class="profit">R$ 342</td>
+                            </tr>
+                            <tr>
+                                <td class="campaign-name">
+                                    <span class="status-dot green"></span>
+                                    📚 Medium Ticket (Curso)
+                                </td>
+                                <td>R$ 20/dia</td>
+                                <td>R$ 197</td>
+                                <td class="highlight">7</td>
+                                <td>R$ 2,90</td>
+                                <td class="profit">R$ 1.379</td>
+                            </tr>
+                            <tr>
+                                <td class="campaign-name">
+                                    <span class="status-dot green"></span>
+                                    🎓 High Ticket (Mentoria)
+                                </td>
+                                <td>R$ 25/dia</td>
+                                <td>R$ 1.497</td>
+                                <td class="highlight">4</td>
+                                <td>R$ 6,40</td>
+                                <td class="profit">R$ 5.988</td>
+                            </tr>
+                            <tr class="totals-row">
+                                <td><strong>TOTAL DO DIA</strong></td>
+                                <td><strong>R$ 60/dia</strong></td>
+                                <td><strong>—</strong></td>
+                                <td class="highlight"><strong>29 vendas</strong></td>
+                                <td><strong>R$ 2,07</strong></td>
+                                <td class="profit"><strong>R$ 7.709/dia</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Key Benefits -->
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⬇️</div>
+                    <div class="benefit-content">
+                        <h4>Custo Reduzido</h4>
+                        <div class="benefit-stat">-68%</div>
+                        <p>Menos gasto por clique e por compra</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⬆️</div>
+                    <div class="benefit-content">
+                        <h4>ROAS Aumentado</h4>
+                        <div class="benefit-stat">2.52x</div>
+                        <p>Retorno sobre investimento em anúncios</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💵</div>
+                    <div class="benefit-content">
+                        <h4>Margem de Lucro</h4>
+                        <div class="benefit-stat">56.4%</div>
+                        <p>Sobra mais dinheiro no bolso</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <div class="benefit-content">
+                        <h4>ROI Máximo</h4>
+                        <div class="benefit-stat">7.62x</div>
+                        <p>Cada R$1 vira R$7,62</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Gallery -->
+            <div class="results-gallery">
+                <h3 class="gallery-title">📸 Prints de Resultados Reais dos Nossos Clientes</h3>
+                <p class="gallery-subtitle">Dashboards reais de campanhas otimizadas pela METASCALE.IA™</p>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/Bc7zS5z.png" alt="Resultado de campanha" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/CTRgvEc.png" alt="Dashboard de métricas" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/04SWtHv.png" alt="ROI de campanha" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/8HQdnp6.png" alt="Lucro gerado" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/hqeCFHv.png" alt="Performance de anúncios" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/N0Bo3kF.png" alt="Resultados de vendas" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/tA71omr.png" alt="Métricas de campanha" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/2591gA5.png" alt="Dashboard UTMify" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/6tN2F3R.png" alt="Faturamento" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/eqDbK2X.jpeg" alt="Dashboard mobile" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/DqVSVcb.png" alt="Métricas detalhadas" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://i.imgur.com/JlU5ECT.jpeg" alt="Resultados finais" loading="lazy">
+                    </div>
+                    <!-- More Results Card -->
+                    <div class="gallery-item more-results-card">
+                        <div class="more-results-content">
+                            <span class="more-icon">+50</span>
+                            <span class="more-text">E muitos outros resultados...</span>
+                            <span class="more-subtext">Clientes em 47+ ofertas diferentes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="gallery-note">💡 Esses são resultados reais de clientes usando campanhas criadas pela
+                    METASCALE.IA™</p>
+            </div>
+
+            <!-- CTA -->
+            <div class="results-cta">
+                <p class="cta-text">Quer resultados assim para o seu negócio?</p>
+                <a href="#demo" class="btn btn-primary btn-xl">
+                    <span>Analisar Minha Oferta Agora</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo Section -->
+    <section id="demo" class="demo-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Demo Interativo</span>
+                <h2 class="section-title">Veja a METASCALE.IA em Ação</h2>
+                <p class="section-subtitle">Digite seu produto e descubra os públicos que mais vão comprar de você.</p>
+            </div>
+
+            <div class="demo-container">
+                <div class="demo-input-wrapper">
+                    <div class="demo-input-group">
+                        <input type="text" id="nicheInput" class="demo-input"
+                            placeholder="Escreva seu produto aqui... Ex: Curso de Marketing Digital, Whey Protein, Tênis Esportivo...">
+                        <button id="analyzeBtn" class="btn btn-primary">
+                            <span>Analisar Produto</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="M21 21l-4.35-4.35" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Demo Results -->
+                <div id="demoResults" class="demo-results hidden">
+                    <div class="demo-loading">
+                        <div class="loading-spinner"></div>
+                        <p>Analisando padrões de intenção...</p>
+                    </div>
+
+                    <div class="demo-content hidden">
+                        <div class="results-header">
+                            <h3>📊 Análise do Produto: <span id="nicheResult"></span></h3>
+                            <span class="results-badge">Demonstração</span>
+                        </div>
+
+                        <!-- Nicho Detectado -->
+                        <div class="detected-niche-banner">
+                            <span class="niche-icon">🔍</span>
+                            <div class="niche-info">
+                                <span class="niche-label">ANALISAMOS SEU PÚBLICO E ELE SE ENCAIXA NO NICHO:</span>
+                                <span id="detectedNiche" class="niche-value locked-niche">🔒 TRANCADO</span>
+                            </div>
+                        </div>
+
+                        <!-- SEÇÃO 1: Estratégia Montada -->
+                        <div class="results-section">
+                            <h4 class="section-label">📈 Estratégia Montada Para Seu Produto</h4>
+
+                            <!-- Banner da Estratégia Criada -->
+                            <div class="strategy-created-banner">
+                                <div class="strategy-created-icon">🚀</div>
+                                <div class="strategy-created-content">
+                                    <h5>Criamos uma estratégia que vai gastar:</h5>
+                                    <span id="dailyBudget" class="strategy-budget-value">R$ 15,00/dia</span>
+                                </div>
+                            </div>
+
+                            <!-- Prévia de Gastos - VISÍVEL -->
+                            <div class="spending-preview-header">
+                                <span class="spending-icon">💰</span>
+                                <span class="spending-title">Prévia de gastos desse orçamento:</span>
+                                <span class="spending-badge-small">MUITO BAIXOS</span>
+                            </div>
+
+                            <div class="costs-grid visible-costs">
+                                <div class="cost-card visible-cost">
+                                    <div class="cost-icon">👁️</div>
+                                    <div class="cost-info">
+                                        <span class="cost-label">Custo por Visualização (CPV)</span>
+                                        <span class="cost-desc">O mais baixo do mercado</span>
+                                    </div>
+                                    <div class="cost-value low-value">R$ 0,003</div>
+                                </div>
+                                <div class="cost-card visible-cost">
+                                    <div class="cost-icon">👆</div>
+                                    <div class="cost-info">
+                                        <span class="cost-label">Custo por Clique (CPC)</span>
+                                        <span class="cost-desc">Extremamente baixo</span>
+                                    </div>
+                                    <div class="cost-value low-value">R$ 0,08</div>
+                                </div>
+                                <div class="cost-card visible-cost">
+                                    <div class="cost-icon">📈</div>
+                                    <div class="cost-info">
+                                        <span class="cost-label">Custo por 1000 Impressões (CPM)</span>
+                                        <span class="cost-desc">Máxima visibilidade</span>
+                                    </div>
+                                    <div class="cost-value low-value">R$ 1,20</div>
+                                </div>
+                                <div class="cost-card visible-cost">
+                                    <div class="cost-icon">🛒</div>
+                                    <div class="cost-info">
+                                        <span class="cost-label">Custo por Compra (CPA)</span>
+                                        <span class="cost-desc">~3 vendas/dia com R$15</span>
+                                    </div>
+                                    <div class="cost-value low-value">R$ 4,50</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SEÇÃO 2: TOP Fatias de Públicos -->
+                        <div class="results-section">
+                            <h4 class="section-label">🎯 TOP FATIAS DE PÚBLICOS QUE COMPRARIAM SEU PRODUTO</h4>
+                            <p class="section-desc">Com base nas tecnologias coletamos que:</p>
+
+                            <div class="audiences-grid">
+                                <!-- Público 1 - Trancado -->
+                                <div class="audience-card locked-audience">
+                                    <div class="audience-header">
+                                        <span class="audience-number">#1</span>
+                                        <span class="audience-name-tag locked-tag">🔒 TRANCADO</span>
+                                    </div>
+                                    <div class="audience-details">
+                                        <div class="detail-row">
+                                            <span class="detail-label">🎯 Chance de Compra:</span>
+                                            <span class="detail-value highlight-green">98%</span>
+                                        </div>
+                                    </div>
+                                    <div class="audience-bar">
+                                        <div class="bar-fill" style="width: 98%"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Público 2 - Trancado -->
+                                <div class="audience-card locked-audience">
+                                    <div class="audience-header">
+                                        <span class="audience-number">#2</span>
+                                        <span class="audience-name-tag locked-tag">🔒 TRANCADO</span>
+                                    </div>
+                                    <div class="audience-details">
+                                        <div class="detail-row">
+                                            <span class="detail-label">🎯 Chance de Compra:</span>
+                                            <span class="detail-value highlight-green">94%</span>
+                                        </div>
+                                    </div>
+                                    <div class="audience-bar">
+                                        <div class="bar-fill" style="width: 94%"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Público 3 - Trancado -->
+                                <div class="audience-card locked-audience">
+                                    <div class="audience-header">
+                                        <span class="audience-number">#3</span>
+                                        <span class="audience-name-tag locked-tag">🔒 TRANCADO</span>
+                                    </div>
+                                    <div class="audience-details">
+                                        <div class="detail-row">
+                                            <span class="detail-label">🎯 Chance de Compra:</span>
+                                            <span class="detail-value highlight-yellow">87%</span>
+                                        </div>
+                                    </div>
+                                    <div class="audience-bar">
+                                        <div class="bar-fill medium" style="width: 87%"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Público 4 - Trancado -->
+                                <div class="audience-card locked-audience">
+                                    <div class="audience-header">
+                                        <span class="audience-number">#4</span>
+                                        <span class="audience-name-tag locked-tag">🔒 TRANCADO</span>
+                                    </div>
+                                    <div class="audience-details">
+                                        <div class="detail-row">
+                                            <span class="detail-label">🎯 Chance de Compra:</span>
+                                            <span class="detail-value highlight-yellow">82%</span>
+                                        </div>
+                                    </div>
+                                    <div class="audience-bar">
+                                        <div class="bar-fill medium" style="width: 82%"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="more-audiences-hint">
+                                <span>+ 6 públicos ocultos com alta intenção de compra</span>
+                            </div>
+                        </div>
+
+                        <!-- SEÇÃO 3: Campanha Configurada -->
+                        <div class="results-section">
+                            <h4 class="section-label">⚙️ CAMPANHA CONFIGURADA:</h4>
+
+                            <div class="campaign-configured-grid">
+                                <div class="config-item locked-config">
+                                    <span class="config-icon">🔒</span>
+                                    <span class="config-label">Objetivo da Campanha</span>
+                                    <span class="config-value locked-value">TRANCADO</span>
+                                </div>
+                                <div class="config-item locked-config">
+                                    <span class="config-icon">🔒</span>
+                                    <span class="config-label">Tipo de Otimização</span>
+                                    <span class="config-value locked-value">TRANCADO</span>
+                                </div>
+                                <div class="config-item locked-config">
+                                    <span class="config-icon">🔒</span>
+                                    <span class="config-label">Posicionamentos</span>
+                                    <span class="config-value locked-value">TRANCADO</span>
+                                </div>
+                                <div class="config-item locked-config">
+                                    <span class="config-icon">🔒</span>
+                                    <span class="config-label">Segmentação Detalhada</span>
+                                    <span class="config-value locked-value">TRANCADO</span>
+                                </div>
+                                <div class="config-item locked-config">
+                                    <span class="config-icon">🔒</span>
+                                    <span class="config-label">Distribuição de Orçamento</span>
+                                    <span class="config-value locked-value">TRANCADO</span>
+                                </div>
+                                <div class="config-item locked-config">
+                                    <span class="config-icon">🔒</span>
+                                    <span class="config-label">Público-Alvo Configurado</span>
+                                    <span class="config-value locked-value">TRANCADO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Unlock CTA -->
+                        <div class="unlock-section">
+                            <div class="unlock-header">
+                                <div class="lock-icon-big">
+                                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="1.5">
+                                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                                    </svg>
+                                </div>
+                                <div class="unlock-text">
+                                    <h4>🚀 Desbloqueie Sua Campanha Completa</h4>
+                                    <p>Receba TUDO: todos os públicos, custos exatos, estratégia pronta e muito mais.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="unlock-benefits">
+                                <span class="benefit-tag">📊 10 Públicos Detalhados</span>
+                                <span class="benefit-tag">💰 Custos Reais</span>
+                                <span class="benefit-tag">🎯 Campanha Pronta</span>
+                                <span class="benefit-tag">⚡ Resultado Instantâneo</span>
+                            </div>
+
+                            <a href="#pricing" class="btn btn-primary btn-xl unlock-btn">
+                                <span>Desbloquear Tudo por Apenas R$35</span>
+                            </a>
+
+                            <p class="unlock-note">💡 É só subir a campanha e começar a vender</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Persuasion Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Investimento</span>
+                <h2 class="section-title">R$35 não é um custo. É um filtro.</h2>
+                <p class="section-subtitle">Uma decisão errada em tráfego custa muito mais que isso.</p>
+            </div>
+
+            <!-- Value Proposition Banner -->
+            <div class="value-banner">
+                <div class="value-banner-content">
+                    <div class="value-icon">🚀</div>
+                    <div class="value-text">
+                        <h3>Campanha Completa Pronta Para Subir</h3>
+                        <p>Você recebe uma campanha <strong>100% montada</strong> usando TODAS as nossas 10 tecnologias
+                            proprietárias. Só digitar o produto, receber e subir.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- How It Works - Simple Process -->
+            <div class="simple-process">
+                <h3>🎯 Simples assim:</h3>
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Digite seu produto</h4>
+                            <p>Só informar o produto ou serviço que você vende</p>
+                        </div>
+                    </div>
+                    <div class="process-arrow">→</div>
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Receba a campanha</h4>
+                            <p>A IA monta tudo automaticamente para você</p>
+                        </div>
+                    </div>
+                    <div class="process-arrow">→</div>
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Suba e escale</h4>
+                            <p>Campanha mais escalável para sua oferta, pronta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- What's Included -->
+            <div class="included-section">
+                <h3>📦 O que você recebe na análise completa:</h3>
+                <div class="included-grid">
+                    <div class="included-item">
+                        <span class="included-icon">📊</span>
+                        <div>
+                            <h4>Dados Completos do Público</h4>
+                            <p>Todos os dados coletados do seu público usando nossas 10 tecnologias proprietárias</p>
+                        </div>
+                    </div>
+                    <div class="included-item">
+                        <span class="included-icon">🎯</span>
+                        <div>
+                            <h4>Campanha Montada</h4>
+                            <p>Estratégia completa pronta para subir - você não precisa saber criar campanha</p>
+                        </div>
+                    </div>
+                    <div class="included-item">
+                        <span class="included-icon">💰</span>
+                        <div>
+                            <h4>Distribuição de Orçamento</h4>
+                            <p>Menor orçamento, maior escala e resultado - economize investindo certo</p>
+                        </div>
+                    </div>
+                    <div class="included-item">
+                        <span class="included-icon">🧠</span>
+                        <div>
+                            <h4>Melhor Estratégia Para Sua Oferta</h4>
+                            <p>A IA faz o trabalho de criar a campanha mais escalável do seu segmento</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cost Reduction Metrics -->
+            <div class="cost-reduction">
+                <h3>📉 Reduza custos em TODAS as métricas:</h3>
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-icon-large">👆</div>
+                        <h4>Custo por Clique</h4>
+                        <div class="metric-reduction">-68%</div>
+                        <p>Menos gasto por cada clique no seu anúncio</p>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon-large">👁️</div>
+                        <h4>Custo por Visualização</h4>
+                        <div class="metric-reduction">-54%</div>
+                        <p>Alcance mais pessoas gastando menos</p>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon-large">🛒</div>
+                        <h4>Custo por Compra</h4>
+                        <div class="metric-reduction">-72%</div>
+                        <p>Cada venda sai muito mais barata</p>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon-large">📈</div>
+                        <h4>Custo por Visibilidade</h4>
+                        <div class="metric-reduction">-61%</div>
+                        <p>Sua marca aparece mais, pagando menos</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- No Expertise Needed Banner -->
+            <div class="no-expertise-banner">
+                <div class="expertise-icon">🤖</div>
+                <div class="expertise-content">
+                    <h3>Você NÃO precisa saber criar campanhas</h3>
+                    <p>Deixe a IA fazer o trabalho. Ela analisa, segmenta, otimiza e entrega a campanha mais escalável
+                        para sua oferta com a melhor estratégia. <strong>Você só sobe.</strong></p>
+                </div>
+            </div>
+
+            <div class="pricing-comparison">
+                <div class="comparison-card negative">
+                    <h3>❌ Sem METASCALE.IA™</h3>
+                    <ul>
+                        <li>
+                            <span class="comparison-value">R$500+</span>
+                            <span class="comparison-label">Gastos em cliques errados</span>
+                        </li>
+                        <li>
+                            <span class="comparison-value">R$300+</span>
+                            <span class="comparison-label">Testes de público inúteis</span>
+                        </li>
+                        <li>
+                            <span class="comparison-value">R$200+</span>
+                            <span class="comparison-label">Públicos genéricos sem conversão</span>
+                        </li>
+                        <li>
+                            <span class="comparison-value">Semanas</span>
+                            <span class="comparison-label">Tempo perdido otimizando manualmente</span>
+                        </li>
+                        <li>
+                            <span class="comparison-value">❌</span>
+                            <span class="comparison-label">Precisa saber criar campanhas</span>
+                        </li>
+                    </ul>
+                    <div class="comparison-total">
+                        <span>Prejuízo médio:</span>
+                        <span class="total-value">R$1.000+</span>
+                    </div>
+                </div>
+
+                <div class="comparison-card positive">
+                    <div class="popular-badge">MAIS INTELIGENTE</div>
+                    <h3>✓ Com METASCALE.IA™</h3>
+                    <ul>
+                        <li>
+                            <span class="comparison-value">R$35</span>
+                            <span class="comparison-label">Análise completa + Campanha pronta</span>
+                        </li>
+                        <li>
+                            <span class="comparison-value">Incluído</span>
+                            <span class="comparison-label">10 tecnologias proprietárias ativas</span>
+                        </li>
+                        <li>
+                            <span class="comparison-value">Incluído</span>
+                            <span class="comparison-label">Menor CPC, CPV, CPA do mercado</span>
+                        </li>
+                        <li>
+                            <span class="comparison-value">Minutos</span>
+                            <span class="comparison-label">Campanha escalável instantânea</span>
+                        </li>
+                        <li>
+                            <span class="comparison-value">✓</span>
+                            <span class="comparison-label">Zero conhecimento necessário</span>
+                        </li>
+                    </ul>
+                    <div class="comparison-total positive">
+                        <span>Investimento único:</span>
+                        <span class="total-value">R$35</span>
+                    </div>
+                    <a href="#" class="btn btn-primary btn-lg">Começar Agora</a>
+                </div>
+            </div>
+
+            <!-- Budget Savings Message -->
+            <div class="savings-message">
+                <h3>💡 Economize seu orçamento</h3>
+                <p>Deixe a gente montar a estratégia pronta para seu produto. Com menor orçamento, você terá maior
+                    escala e resultados.</p>
+            </div>
+
+            <div class="pricing-quotes">
+                <blockquote>"R$35 não é um custo. É um filtro."</blockquote>
+                <blockquote>"Essa análise vale centenas."</blockquote>
+                <blockquote>"Só digitar o produto, receber e subir a campanha."</blockquote>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Resultados Reais</span>
+                <h2 class="section-title">O que dizem nossos clientes</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"A METASCALE.IA reduziu meu CPC em 72% na primeira semana. Nunca vi uma segmentação tão
+                            precisa."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div class="author-info">
+                            <span class="author-name">Marcus Silva</span>
+                            <span class="author-role">E-commerce de Suplementos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Economizei R$3.000 no primeiro mês. A IA encontrou públicos que eu nunca teria descoberto
+                            sozinho."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div class="author-info">
+                            <span class="author-name">Ana Beatriz</span>
+                            <span class="author-role">Infoprodutora</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"O Índice de Intenção Real mudou completamente minha estratégia. Agora sei exatamente quem
+                            vai comprar."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div class="author-info">
+                            <span class="author-name">Roberto Santos</span>
+                            <span class="author-role">Agência de Marketing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section">
+        <div class="container">
+            <div class="final-cta-content">
+                <h2>Pare de adivinhar. Comece a converter.</h2>
+                <p>A METASCALE.IA™ está pronta para revelar quem realmente quer comprar de você.</p>
+                <a href="#demo" class="btn btn-primary btn-xl">
+                    <span>Analisar Meu Público Agora</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">∞</span>
+                        <span class="logo-text">METASCALE.IA</span>
+                    </a>
+                    <p>IA proprietária de segmentação por intenção real.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Produto</h4>
+                    <a href="#features">Tecnologias</a>
+                    <a href="#demo">Demo</a>
+                    <a href="#pricing">Preços</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Privacidade</a>
+                    <a href="#">Cookies</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contato</h4>
+                    <a href="#">Suporte</a>
+                    <a href="#">Parcerias</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 METASCALE.IA™ — Todos os direitos reservados.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Fixed CTA -->
+    <div class="mobile-cta">
+        <a href="#demo" class="btn btn-primary">Analisar Público</a>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
